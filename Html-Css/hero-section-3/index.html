@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <title>Hero Section 3</title>
+  </head>
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #1f2937;
+    }
+
+    header {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      align-items: center;
+    }
+
+    header img {
+      padding: 10px;
+    }
+
+    ul {
+      padding: 0;
+    }
+
+    ul li {
+      display: inline;
+      padding: 15px 25px;
+    }
+    ul li a {
+      font-size: 1em;
+      color: rgba(255, 255, 255, 0.719);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .log_in {
+      margin-left: auto;
+      width: 10%;
+    }
+
+    header button {
+      border-radius: 10px;
+      border: none;
+      padding: 13px 10px;
+      background-color: #ffffff23;
+      color: white;
+      margin: 10px;
+      width: 100px;
+      font-size: 1em;
+      font-weight: 600;
+    }
+
+    .partitions {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .article_left,
+    .article_right {
+      width: 690px;
+      height: 555px;
+    }
+
+    .hero_section_text {
+      height: 555px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .text_header h1 {
+      line-height: 70px;
+      align-self: flex-start;
+      font-size: 4em;
+      width: 100%;
+      padding: 0px 25px;
+      margin: 0;
+      text-align: left;
+    }
+
+    .hero_section_text p {
+      font-size: 1.5em;
+      color: white;
+      width: 80%;
+      padding: 0px 25px;
+      text-align: left;
+    }
+
+    .contact_form {
+      background-color: #fff;
+      overflow: hidden;
+      position: relative;
+      top: 60px;
+      left: 150px;
+      border: 2px solid #d4d4d4;
+      border-radius: 10px;
+      padding: 20px;
+      width: 33vw;
+      height: 70vh;
+    }
+
+    .direct_sign_up {
+      width: 70%;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 15px 0;
+    }
+    .margin {
+      display: flex;
+      flex-direction: row;
+    }
+    .contact_info {
+      margin: 5px;
+      padding: 20px 0px;
+      overflow: hidden;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="password"] {
+      padding: 12px;
+      margin: 10px 0px;
+      width: 93.8%;
+      border-radius: 5px;
+      border: 2px solid #e4e4e7;
+    }
+
+    input[type="submit"] {
+      color: white;
+      background-color: #6366f1;
+      padding: 15px;
+      width: 99.7%;
+      margin: 10px 0px 25px 0px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    .margin {
+      margin: 5px 0px 15px 0px;
+      text-align: center;
+      border-bottom: 1px solid #d4d4d4;
+      display: block;
+    }
+    .links {
+      flex: 1;
+    }
+
+    .links button {
+      width: 100%;
+      background-color: #fff;
+      border: 2px solid #d4d4d4;
+      border-radius: 8px;
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+    }
+
+    .links button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .margin span.side_lines {
+      line-height: 20px;
+      display: inherit;
+      margin-bottom: -8.4px;
+    }
+
+    .terms_conditions p {
+      padding: 15px 0px;
+      font-size: 12px;
+      color: grey;
+    }
+
+    .terms_conditions strong {
+      color: black;
+    }
+  </style>
+  <body>
+    <header>
+      <a href="#">
+        <img src="images/logo.png" alt="Logo" width="120" />
+      </a>
+      <ul>
+        <li><a href="#">Product</a></li>
+        <li><a href="#">features</a></li>
+        <li><a href="#">Marketplace</a></li>
+        <li><a href="#">Company</a></li>
+      </ul>
+
+      <div class="log_in">
+        <button>Log in</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="partitions">
+        <div class="article_left">
+          <div class="hero_section_text">
+            <div class="text_header">
+              <h1 class="title_1" style="color: white">
+                Data to encrich your <br /><span
+                  class="title_2"
+                  style="color: #6366f1"
+                  >online business</span
+                >
+              </h1>
+            </div>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nulla,
+              doloribus aspernatur eius voluptatum dolorum voluptatibus eum
+              molestias quod distinctio?
+            </p>
+          </div>
+        </div>
+        <div class="article_right">
+          <div class="contact_form">
+            <span>Sign in with</span>
+            <div class="direct_sign_up">
+              <div class="links" id="facebook_logo">
+                <button style="width: 132px">
+                  <i
+                    class="fab fa-facebook-f"
+                    style="color: #1877f2; font-size: 20px"
+                  ></i>
+                </button>
+              </div>
+              <div class="links" id="twitter_logo">
+                <button style="width: 132px">
+                  <i
+                    class="fab fa-x-twitter"
+                    style="color: #000000; font-size: 20px"
+                  ></i>
+                </button>
+              </div>
+              <div class="links" id="google_logo">
+                <button style="width: 132px">
+                  <i
+                    class="fab fa-google"
+                    style="color: #db4437; font-size: 20px"
+                  ></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="margin">
+              <span class="side_lines"
+                ><span
+                  style="
+                    padding: 0px 8px;
+                    background-color: #fff;
+                    color: #a1a1aa;
+                  "
+                  >Or</span
+                ></span
+              >
+            </div>
+
+            <div class="Contact_info">
+              <input type="text" placeholder="full name" />
+              <input
+                type="tel"
+                name="Mobile Number or email"
+                id="mb no. or email"
+                placeholder="Mobile number or email"
+              />
+              <input
+                type="password"
+                name="Password"
+                id="password"
+                placeholder="Password"
+              />
+              <input type="submit" value="Create your account" />
+            </div>
+
+            <hr />
+
+            <div class="terms_conditions">
+              <p>
+                By signing up, you agree to our
+                <strong>Terms, Data policy</strong> and
+                <strong>Cookies Policy.</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

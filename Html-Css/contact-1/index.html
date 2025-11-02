@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+  </head>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Oswald&family=Rowdies:wght@700&display=swap");
+
+    * {
+      box-sizing: border-box;
+      background-color: rgb(77, 77, 77);
+    }
+
+    body {
+      color: white;
+      margin: 75px 280px 75px 280px;
+      padding: 5px 25px 25px;
+    }
+
+    .heading {
+      text-align: center;
+      font-family: "Work Sans", sans-serif;
+    }
+
+    h1 {
+      font-family: "Rowdies", cursive;
+      font-size: 60px;
+      margin: 20px;
+    }
+
+    h2 {
+      padding-top: 22px;
+      padding-bottom: 15px;
+      text-align: center;
+      font-family: "Poppins", sans-serif;
+      font-weight: 100;
+      font-size: 30px;
+    }
+
+    input[type="text"],
+    input[type="tel"] {
+      margin: 5px;
+      padding: 5px;
+      width: 48%;
+      border-top: 0px;
+      border-right: 0px;
+      border-bottom: 1px solid rgb(255, 255, 255);
+      border-left: 0px;
+    }
+    .right {
+      float: right;
+      left: 45px;
+    }
+
+    #place .left {
+      float: left;
+    }
+    #full input[type="text"],
+    input[type="button"],
+    .complete,
+    textarea,
+    select {
+      width: 100%;
+    }
+    textarea {
+      background-color: rgba(255, 255, 255, 0.336);
+      border: none;
+      border-radius: 3px;
+    }
+
+    select {
+      color: white;
+      border: 1px solid white;
+      height: 35px;
+      border-radius: 3px;
+    }
+
+    input[type="button"] {
+      border: 0px;
+      border-radius: 4px;
+      letter-spacing: 0.11em;
+      height: 46px;
+      font-family: "Source Sans Pro", sans-serif;
+      font-weight: 800;
+      color: rgb(0, 0, 0);
+      background-color: rgba(74, 197, 125, 0.863);
+    }
+
+    #place,
+    #Pinfo {
+      font-family: "Lato", sans-serif;
+      font-weight: 400;
+    }
+
+    h3 {
+      font-family: "Source Sans Pro", sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    input[type="button"]:hover {
+      background-color: rgba(4, 192, 83, 0.863);
+    }
+
+    input[type="button"]:active {
+      transform: scale(0.982);
+    }
+  </style>
+  <body>
+    <div class="contact_Us">
+      <div class="heading">
+        <h1>Contact Us</h1>
+        <p class="heading">
+          Fill out the form below and we'll be in touch as soon as possible!
+        </p>
+      </div>
+      <!--Personal Info-->
+      <div>
+        <h2>Personal Information</h2>
+        <div>
+          <div>
+            <div id="place">
+              <p class="right">Last name*</p>
+              <p class="left">First name*</p>
+            </div>
+            <br /><br />
+            <div>
+              <p>
+                <input type="text" name="first name" id="First name" />
+                <input type="text" name="Last name" id="Last name" />
+              </p>
+            </div>
+          </div>
+          <div>
+            <div id="place">
+              <p class="right">Email*</p>
+              <p class="left">Phone number*</p>
+            </div>
+            <br /><br />
+            <div>
+              <p>
+                <input type="tel" name="Pnumber" id="Pnumber" />
+                <input type="text" name="Email" id="Email" />
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Personal Info-->
+        <div>
+          <h3>Address*</h3>
+          <div id="hover">
+            <div>
+              <div id="place">
+                <p class="right">City/Suburbs</p>
+                <p class="left">Street*</p>
+              </div>
+              <br /><br />
+              <div>
+                <p>
+                  <input type="text" name="Street" id="Street" />
+                  <input type="text" name="City" id="City" />
+                </p>
+              </div>
+            </div>
+            <div>
+              <div id="place">
+                <p class="right">Zip/Post Code*</p>
+                <p class="left">State*</p>
+              </div>
+              <br /><br />
+              <div>
+                <p>
+                  <input type="tel" name="State" id="State" />
+                  <input type="text" name="Pincode" id="Pincode" />
+                </p>
+              </div>
+            </div>
+          </div>
+          <br />
+          <div id="full">
+            <p>Country*</p>
+            <input type="text" name="country" id="country" />
+          </div>
+        </div>
+        <!--Product info-->
+        <div id="Pinfo">
+          <h2>Product Information</h2>
+          <p>Product Model*</p>
+          <select name="model" id="model">
+            <option value="A">None</option>
+            <option value="A">Model A</option>
+            <option value="A">Model B</option>
+            <option value="A">Model C</option>
+            <option value="A">Model D</option>
+          </select>
+          <p>Discribe the issue*</p>
+          <textarea name="issue" id="issue" cols="30" rows="10"></textarea>
+          <br /><br />
+          <input type="button" value="Submit" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

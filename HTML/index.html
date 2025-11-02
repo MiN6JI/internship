@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="HTML structure example covering all basics"
+    />
+    <title>HTML Basics Example</title>
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <h1>My Sample Website</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <!-- Section 1 -->
+      <section id="home">
+        <h2>Welcome Section</h2>
+        <p>
+          This page shows most of the basic HTML elements you should know. You
+          can use <strong>strong</strong> for importance and <em>em</em> for
+          emphasis.
+        </p>
+        <p>
+          Here’s a
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+            target="_blank"
+            >link to learn HTML</a
+          >.
+        </p>
+      </section>
+
+      <!-- Section 2 -->
+      <section id="about">
+        <h2>About HTML</h2>
+        <article>
+          <h3>Introduction</h3>
+          <p>
+            HTML stands for HyperText Markup Language. It defines the structure
+            of web pages.
+          </p>
+        </article>
+        <article>
+          <h3>Key Features</h3>
+          <ul>
+            <li>Uses tags and attributes</li>
+            <li>Supports multimedia elements</li>
+            <li>Is the foundation of all web pages</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Section 3 -->
+      <section id="services">
+        <h2>Our Services</h2>
+        <ol>
+          <li>Web Design</li>
+          <li>Frontend Development</li>
+          <li>SEO Optimization</li>
+        </ol>
+
+        <h3>Sample Table</h3>
+        <table border="1">
+          <caption>
+            Service Price List
+          </caption>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Price</th>
+              <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Web Design</td>
+              <td>$500</td>
+              <td>2 Weeks</td>
+            </tr>
+            <tr>
+              <td>Frontend Development</td>
+              <td>$800</td>
+              <td>3 Weeks</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Section 4 -->
+      <section id="media">
+        <h2>Media Elements</h2>
+        <figure>
+          <img src="https://picsum.photos/200/300" alt="Placeholder image" />
+          <figcaption>Example of an image with alt text and caption</figcaption>
+        </figure>
+
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/pnLRuGL-ezY?si=ojZgPpi-cxyewu8Q"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <!-- Section 5 -->
+      <section id="forms">
+        <h2>Form Example</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+
+            <br /><br />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <br /><br />
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" />
+
+            <br /><br />
+
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender">
+              <option value="">--Select--</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+
+            <br /><br />
+
+            <label>
+              <input type="checkbox" name="subscribe" checked /> Subscribe to
+              newsletter
+            </label>
+
+            <br /><br />
+
+            <label>Feedback:</label><br />
+            <textarea name="message" rows="4" cols="30"></textarea>
+
+            <br /><br />
+
+            <input type="submit" value="Submit" />
+            <input type="reset" value="Reset" />
+          </fieldset>
+        </form>
+      </section>
+
+      <!-- Section 6 -->
+      <section id="contact">
+        <address>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Perspiciatis, aliquid.
+          </p>
+          Contact us at: <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 My Sample Website</p>
+    </footer>
+  </body>
+</html>
